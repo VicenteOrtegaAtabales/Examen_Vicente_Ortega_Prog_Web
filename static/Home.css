@@ -1,0 +1,38 @@
+body {
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+background-color: lightgray;
+font-family: Arial, sans-serif;
+}
+
+.button-container {
+display: grid;
+grid-template-columns: repeat(2,1fr);
+gap: 30px;
+align-items: center;
+}
+
+.button {
+display: flex;
+justify-content: center;
+align-items: center;
+width: 180px;
+height: 150px;
+font-size: 20px;
+color: white;
+border: none;
+text-decoration: none;
+cursor: pointer;
+transition: background-color 0.5s ease;
+}
+
+.ej1 {
+background-color: purple;
+}
+
+.ej2 {
+background-color: lightgreen;
+}
